@@ -1,0 +1,52 @@
+# StashCheck Setup Instructions
+
+## 1. Database Setup (Cloud SQL)
+
+You need a PostgreSQL database instance on Google Cloud.
+
+1.  **Create Instance:**
+    If you haven't already, create a Cloud SQL PostgreSQL instance:
+    ```bash
+    gcloud sql instances create stashcheck-db \
+        --database-version=POSTGRES_15 \
+        --cpu=1 \
+        --memory=3840MiB \
+        --region=us-central1
+    ```
+
+2.  **Create Database & User:**
+    ```bash
+    gcloud sql databases create stashcheck --instance=stashcheck-db
+    gcloud sql users create stashuser --instance=stashcheck-db --password=stashpassword
+    ```
+
+3.  **Start Cloud SQL Proxy:**
+    To allow the local application to connect to the Cloud SQL instance, start the proxy in a background terminal:
+    ```bash
+    # Ensure you have the cloud_sql_proxy binary or install it
+    # Setup for Linux/Cloud Shell:
+    wget https://dl.google.com/cloudsql/cloud_sql_proxy.linux.amd64 -O cloud_sql_proxy
+    chmod +x cloud_sql_proxy
+    
+    # Run the proxy (replace <PROJECT_ID> with your actual project ID)
+    ./cloud_sql_proxy -instances=agentdev-470303:us-central1:stashcheck-db=tcp:5432 &
+    ```
+    *Note: If you are running locally without the proxy binary, you might need to install it.*
+    ## DC Note:# nohup cloud-sql-proxy agentdev-470303:us-central1:stashcheck-db --port 5432 > proxy.out 2>&1 &
+
+## 2. Environment Variables
+
+Create a `.env` file in `src/server` (or root if using workspaces) with the following:
+
+```env
+DATABASE_URL="postgresql://stashuser:stashpassword@localhost:5432/stashcheck"
+GOOGLE_CLOUD_PROJECT="your-project-id"
+# Ensure you are authenticated with gcloud auth application-default login for Vertex AI
+```
+
+## 3. Migration
+
+After setting up the DB and proxy, run the migration to create the tables:
+```bash
+npx prisma migrate dev --name init
+```

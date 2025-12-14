@@ -38,7 +38,8 @@ export const authenticate = async (req: Request, res: Response, next: NextFuncti
   }
 
   if (!token) {
-    console.log('Auth Middleware: No token provided. Headers/Body/Query checked.');
+    console.log('Auth Middleware: No token provided for path:', req.path);
+    console.log('Headers:', JSON.stringify(req.headers));
     return res.status(401).json({ error: 'Unauthorized: No token provided' });
   }
 

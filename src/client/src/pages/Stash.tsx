@@ -1,9 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 import { getLinks, addLink, deleteLink, updateLinkStatus, Link } from '../services/api';
-import { LinkCard } from './LinkCard';
+import { LinkCard } from '../components/LinkCard';
+import { Link as RouterLink } from 'react-router-dom';
+import { ArrowLeft } from 'lucide-react';
 
-export const Dashboard: React.FC = () => {
+export const Stash: React.FC = () => {
   const { user, signOut, getToken } = useAuth();
   const [links, setLinks] = useState<Link[]>([]);
   const [urlInput, setUrlInput] = useState('');
@@ -81,9 +83,14 @@ export const Dashboard: React.FC = () => {
   return (
     <div className="max-w-4xl mx-auto p-4">
       <header className="flex justify-between items-center mb-8 border-b pb-4">
-        <div>
-            <h1 className="text-2xl font-bold text-gray-900">Stash v2</h1>
-            <p className="text-sm text-gray-500">Logged in as {user?.email}</p>
+        <div className="flex items-center gap-4">
+            <RouterLink to="/" className="text-gray-500 hover:text-gray-700">
+                <ArrowLeft className="w-6 h-6" />
+            </RouterLink>
+            <div>
+                <h1 className="text-2xl font-bold text-gray-900">Stash</h1>
+                <p className="text-sm text-gray-500">Logged in as {user?.email}</p>
+            </div>
         </div>
         <button 
             onClick={() => signOut()} 

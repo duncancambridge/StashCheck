@@ -12,10 +12,18 @@ const app = express();
 const PORT = process.env.PORT || 8080;
 const prisma = new PrismaClient();
 
+// DEBUG: Log all requests (BEFORE CORS)
+app.use((req, res, next) => {
+    console.log(`[DEBUG] Incoming ${req.method} ${req.url}`);
+    console.log(`[DEBUG] Headers:`, JSON.stringify(req.headers));
+    next();
+});
+
 // Middleware
 app.use(cors({
   origin: true, // Allow any origin
-  credentials: true
+  credentials: true,
+  allowedHeaders: ['Content-Type', 'Authorization', 'X-Auth-Token']
 }));
 app.use(express.json());
 app.use(morgan('dev'));

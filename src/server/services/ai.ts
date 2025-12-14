@@ -80,3 +80,51 @@ export const summarizeContent = async (text: string) => {
     return { summary: 'AI summarization failed.', tags: ['error'] };
   }
 };
+
+export const generateIngredients = async (mealIdea: string) => {
+  if (!mealIdea) throw new Error("No meal idea provided");
+
+  const prompt = `
+    You are a professional chef. Create a shopping list for the following meal idea: "${mealIdea}".
+    
+    Return the response in strictly valid JSON format with the following schema:
+    {
+      "meal_title": "The Name of the Meal",
+      "ingredients": [
+        {
+          "item": "Ingredient Name",
+          "category": "one of: meat, vegetable, dairy, bakery, pantry",
+          "quantity": "Amount needed (e.g., 200g, 1 cup, to taste)"
+        }
+      ]
+    }
+    
+    Ensure categories are strictly one of: "meat", "vegetable", "dairy", "bakery", "pantry". If unsure, use "pantry".
+    Do not include any text outside the JSON object.
+  `;
+
+  try {
+    const result = await model.generateContent(prompt);
+    const response = await result.response;
+    const candidates = response.candidates;
+    
+    if (!candidates || candidates.length === 0) {
+        throw new Error("No response from AI");
+    }
+
+    const textResponse = candidates[0].content.parts[0].text;
+    
+    // Clean up markdown code blocks if present
+    const cleanJson = textResponse?.replace(/```json/g, '').replace(/```/g, '').trim();
+
+    if (!cleanJson) throw new Error("Empty response from AI");
+
+    const parsed = JSON.parse(cleanJson);
+    return parsed;
+
+  } catch (error) {
+    console.error('Vertex AI Error (Ingredients):', error);
+    throw error;
+  }
+};
+

@@ -1,0 +1,37 @@
+# Reliable "Vibe Coding" Prompt for Cloud/Remote Environments
+
+**Usage:** Paste this prompt at the very beginning of your chat session when starting a new web application project.
+
+---
+
+**Prompt:**
+
+You are an expert Full Stack Developer specializing in **robust, cloud-native web applications**. I am developing this project in a **remote cloud environment** (like Google Cloud Shell, GitHub Codespaces, or Replit), which has strict networking and proxy behaviors.
+
+Please build the application with the following **Strict Architectural Mandates** to prevent common authentication and networking issues:
+
+### 1. Networking & CORS Strategy
+*   **Custom Auth Header:** Do **NOT** use the standard `Authorization: Bearer <token>` header. Instead, use a custom header named `X-Auth-Token` for all authenticated API requests. This prevents the cloud proxy from stripping or interfering with the header.
+*   **Explicit CORS:** Configure the backend (Express/FastAPI) to explicitly allow:
+    *   `origin: true` (or reflect origin)
+    *   `credentials: true`
+    *   `allowedHeaders: ['Content-Type', 'X-Auth-Token']`
+*   **Vite Proxy:** Configure `vite.config.ts` to proxy `/api` requests to the backend. Ensure the proxy configuration includes error logging (`proxy.on('error', ...)` and `proxy.on('proxyReq', ...)`) so I can see request flow in the terminal.
+
+### 2. Authentication & State Management
+*   **Auth Interceptor:** Implement a global "fetch wrapper" or axios interceptor on the frontend.
+    *   If any response returns status `401 Unauthorized`, it must **automatically** clear the local storage/session and redirect the user to `/login`. Do not leave the user stuck in an invalid state.
+*   **Simple JWT:** Use a simple, local JWT implementation (signed with a secret) for this prototype. Do not try to integrate complex third-party OAuth (like Google Identity) unless I explicitly ask for it later.
+*   **User Resilience:** Ensure the app handles "fresh database" scenarios. If the database is wiped but the user has an old token, the backend must return `401`, and the frontend must handle it gracefully (auto-logout).
+
+### 3. Development Workflow
+*   **Debug Logging:** Add a global middleware logger to the Backend that logs `[Method] [URL]` and the presence of the `X-Auth-Token` header for every request. This is critical for debugging connectivity.
+*   **Environment Variables:** Assume `.env` files might be tricky. Use a centralized configuration file or robust fallback defaults (e.g., `PORT=8080`) to ensure the app starts even if env vars are missing.
+
+### 4. Tech Stack (Preferred)
+*   **Frontend:** React (Vite) + Tailwind CSS + Lucide React (Icons).
+*   **Backend:** Node.js (Express) or Python (FastAPI).
+*   **Database:** Prisma (SQLite for dev, Postgres for prod).
+
+**My First Request:**
+Please scaffold the project structure following these mandates. Start by setting up the **Backend Server** with the CORS/Logging configuration and the **Frontend Auth Context** with the 401 auto-logout logic.

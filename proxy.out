@@ -1,18 +1,91 @@
 nohup: ignoring input
-2025/12/11 06:13:48 Authorizing with OAuth2 token
-2025/12/11 06:13:49 [agentdev-470303:us-central1:stash2-db-instance] Listening on 127.0.0.1:5433
-2025/12/11 06:13:49 The proxy has started successfully and is ready for new connections!
-2025/12/11 06:14:13 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:40544
-2025/12/11 06:14:22 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:57348
-2025/12/11 06:16:09 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
-2025/12/11 06:16:09 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
-2025/12/11 06:16:50 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:45014
-2025/12/11 06:17:00 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:34484
-2025/12/11 06:18:53 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
-2025/12/11 06:18:53 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
-2025/12/11 06:19:28 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:46934
-2025/12/11 06:19:50 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:36562
-2025/12/11 06:21:21 [agentdev-470303:us-central1:stash2-db-instance] Accepted connection from 127.0.0.1:46492
-2025/12/11 06:28:44 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
-2025/12/11 06:28:44 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
-2025/12/11 06:28:44 [agentdev-470303:us-central1:stash2-db-instance] client closed the connection
+2025/12/12 01:55:36 Authorizing with Application Default Credentials
+2025/12/12 01:55:36 [agentdev-470303:us-central1:stashcheck-db] Listening on 127.0.0.1:5432
+2025/12/12 01:55:36 The proxy has started successfully and is ready for new connections!
+2025/12/12 02:00:19 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:57458
+2025/12/12 02:00:22 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:00:22 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:57462
+2025/12/12 02:00:24 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:34904
+2025/12/12 02:00:31 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:00:36 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:38146
+2025/12/12 02:00:43 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:00:45 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:49046
+2025/12/12 02:00:51 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:00:52 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:33934
+2025/12/12 02:00:59 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:01:01 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:03:15 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:51418
+2025/12/12 02:04:41 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:04:49 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:52640
+2025/12/12 02:05:18 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:56452
+2025/12/12 02:06:00 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:52266
+2025/12/12 02:08:05 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:08:05 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:08:05 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:12:04 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:41176
+2025/12/12 02:12:21 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:38706
+2025/12/12 02:14:18 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:37586
+2025/12/12 02:15:16 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:15:16 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:15:16 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:15:22 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:38956
+2025/12/12 02:15:42 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:35486
+2025/12/12 02:17:14 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:17:14 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:17:21 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:53722
+2025/12/12 02:17:37 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:17:47 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:48602
+2025/12/12 02:18:20 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:48596
+2025/12/12 02:21:59 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:21:59 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:23:57 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:44590
+2025/12/12 02:24:15 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:49406
+2025/12/12 02:24:20 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:49420
+2025/12/12 02:27:14 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:34774
+2025/12/12 02:27:45 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:36964
+2025/12/12 02:28:33 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:28:33 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:28:33 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:28:33 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:28:33 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:28:44 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:46204
+2025/12/12 02:30:12 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:57590
+2025/12/12 02:30:15 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:57598
+2025/12/12 02:30:21 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:57600
+2025/12/12 02:31:06 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:51398
+2025/12/12 02:35:33 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:35:33 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:60354
+2025/12/12 02:35:38 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:35:38 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:60366
+2025/12/12 02:41:47 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:41:47 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:57976
+2025/12/12 02:41:51 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:41:51 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:57984
+2025/12/12 02:41:58 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:41:58 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:43062
+2025/12/12 02:51:28 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 02:51:28 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:47682
+2025/12/12 02:51:40 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:58492
+2025/12/12 02:51:40 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 03:06:36 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:58798
+2025/12/12 03:06:36 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 03:20:51 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:50440
+2025/12/12 03:20:51 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 03:24:16 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:43346
+2025/12/12 03:24:16 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 03:29:52 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 03:29:52 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:45732
+2025/12/12 04:02:56 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:38794
+2025/12/12 04:02:56 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 04:02:56 [agentdev-470303:us-central1:stashcheck-db] failed to connect to instance: failed to get instance: refresh error: failed to get instance metadata (connection name = "agentdev-470303:us-central1:stashcheck-db"): Get "https://sqladmin.googleapis.com/sql/v1beta4/projects/agentdev-470303/instances/stashcheck-db/connectSettings?alt=json&prettyPrint=false": credentials: invalid token JSON from metadata: EOF
+2025/12/12 04:02:56 [agentdev-470303:us-central1:stashcheck-db] client closed the connection
+2025/12/12 04:02:56 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:38802
+2025/12/12 04:02:56 [agentdev-470303:us-central1:stashcheck-db] failed to connect to instance: failed to get instance: refresh error: failed to get instance metadata (connection name = "agentdev-470303:us-central1:stashcheck-db"): Get "https://sqladmin.googleapis.com/sql/v1beta4/projects/agentdev-470303/instances/stashcheck-db/connectSettings?alt=json&prettyPrint=false": credentials: invalid token JSON from metadata: EOF
+2025/12/12 04:27:55 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:44502
+2025/12/12 04:27:55 [agentdev-470303:us-central1:stashcheck-db] failed to connect to instance: failed to get instance: refresh error: failed to get instance metadata (connection name = "agentdev-470303:us-central1:stashcheck-db"): Get "https://sqladmin.googleapis.com/sql/v1beta4/projects/agentdev-470303/instances/stashcheck-db/connectSettings?alt=json&prettyPrint=false": credentials: invalid token JSON from metadata: EOF
+2025/12/12 04:27:55 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:44516
+2025/12/12 04:27:55 [agentdev-470303:us-central1:stashcheck-db] failed to connect to instance: failed to get instance: refresh error: failed to get instance metadata (connection name = "agentdev-470303:us-central1:stashcheck-db"): Get "https://sqladmin.googleapis.com/sql/v1beta4/projects/agentdev-470303/instances/stashcheck-db/connectSettings?alt=json&prettyPrint=false": credentials: invalid token JSON from metadata: EOF
+2025/12/12 05:04:56 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:41132
+2025/12/12 05:04:56 [agentdev-470303:us-central1:stashcheck-db] failed to connect to instance: failed to get instance: refresh error: failed to get instance metadata (connection name = "agentdev-470303:us-central1:stashcheck-db"): Get "https://sqladmin.googleapis.com/sql/v1beta4/projects/agentdev-470303/instances/stashcheck-db/connectSettings?alt=json&prettyPrint=false": credentials: invalid token JSON from metadata: EOF
+2025/12/12 05:04:56 [agentdev-470303:us-central1:stashcheck-db] Accepted connection from 127.0.0.1:41136
+2025/12/12 05:04:56 [agentdev-470303:us-central1:stashcheck-db] failed to connect to instance: failed to get instance: refresh error: failed to get instance metadata (connection name = "agentdev-470303:us-central1:stashcheck-db"): Get "https://sqladmin.googleapis.com/sql/v1beta4/projects/agentdev-470303/instances/stashcheck-db/connectSettings?alt=json&prettyPrint=false": credentials: invalid token JSON from metadata: EOF

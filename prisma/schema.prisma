@@ -9,23 +9,38 @@ generator client {
 }
 
 model User {
-  id        String   @id @default(uuid())
-  email     String   @unique
-  password  String
-  createdAt DateTime @default(now())
-  links     Link[]
+  id               String            @id @default(uuid())
+  email            String            @unique
+  password         String
+  createdAt        DateTime          @default(now())
+  links            Link[]
+  savedIngredients SavedIngredient[]
 }
 
 model Link {
-  id          String   @id @default(uuid())
-  url         String
-  title       String?
-  summary     String?  @db.Text
-  tags        String[]
-  createdAt   DateTime @default(now())
-  isRead      Boolean  @default(false)
-  userId      String
-  user        User     @relation(fields: [userId], references: [id])
-  
+  id        String   @id @default(uuid())
+  url       String
+  title     String?
+  summary   String?  @db.Text
+  tags      String[]
+  createdAt DateTime @default(now())
+  isRead    Boolean  @default(false)
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+
+  @@index([userId])
+}
+
+model SavedIngredient {
+  id        String   @id @default(uuid())
+  mealName  String?
+  item      String
+  category  String
+  quantity  String
+  isChecked Boolean  @default(false)
+  createdAt DateTime @default(now())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+
   @@index([userId])
 }
